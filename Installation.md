@@ -1,4 +1,4 @@
-MAGNETO can be installed on a machine by cloning the repository. This can be done by running the following commands in the terminal:
+Installing MAGNETO is fairly simple can be installed on a machine by cloning the repository. This can be done by running the following commands in the terminal:
 ```bash
 > git clone https://github.com/Kushaalkumar-pothula/MAGNETO-Code.git
 > cd MAGNETO-Code
