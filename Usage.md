@@ -1,8 +1,20 @@
-# Usage
-
-MAGNETO can be run by running the `run.sh` shell script. This can be done by running the following commands:
+There are two methods of running MAGNETO: **Default** and **Custom**.
+## Default Method
+In the default method, MAGNETO uses default values of physical parameters. To run MAGNETO with default physical parameters, execute the following command in the terminal:
 ```bash
-> chmod +x run.sh
-> ./run.sh
+> bash run.sh
 ```
-This will run MAGNETO. The results of the simulation are also analyzed, which can be found in the same directory.
+## Custom Method
+In the custom method, you can provide values for the physical parameters of the magnetar. To get help with the input options, use the ```-h``` flag:
+```bash
+> python energy_evol_modular.py -h
+  usage: energy_evol_modular.py [-h] E [E ...] a [a ...]
+
+Simulate flaring activity of a magnetar using the Monte Carlo method.
+
+positional arguments:
+  E           Total magetic energy of the magnetar
+  a           Power of time in energy-time relation, known as alpha
+
+optional arguments:
+  -h, --help  show this help message and exit```
